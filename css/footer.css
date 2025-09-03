@@ -1,0 +1,22 @@
+.kottasi{
+    margin-top: 20px;
+    background-color: white;
+}
+
+.navbarcha{
+    padding: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h5{
+    font-family: Inter;
+    font-weight: 800px;
+    font-style: Extra Bold;
+    font-size: 20px;
+    line-height: 100%;
+    opacity: 0.7;
+    letter-spacing: 0%;
+
+}

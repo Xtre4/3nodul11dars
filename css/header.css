@@ -1,0 +1,88 @@
+header{
+    background-image: url(../img/slider2\ 2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 100px;
+}
+
+
+.logotip{
+    width: 169px;
+    height: 34px;
+    top: 39px;
+}
+.tugma{
+    width: 300px;
+    height: 50px;
+    position:absolute;
+    top: 20px;
+    left: 1200px;
+    opacity: 1;
+    border-width: 1px;
+    font-size: 20px;
+    padding: 20px;
+
+}
+.lupa{
+    width: 14px;
+    height: 14px;
+    top: 40px;
+    left: 1450px;
+    position: absolute;
+    opacity: 1;
+    border-width: 1px;
+
+}
+.list{
+    padding-left: 60px;
+    display: flex;
+    gap: 50px;
+    color: white;
+    justify-content:start;
+    align-items: start;
+    /* width: 77px;
+    height: 22px;
+    top: 44px;
+    left: 311px;
+    position: absolute;
+    opacity: 1; */
+
+}
+
+.opshiy{
+    padding: 30px;
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    align-items: center;
+}
+
+h1{
+    font-family: Inter;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 55px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #fff;
+
+}
+.opshitcha{
+    display: block;
+    padding-top: 100px;
+    padding-left: 20px;
+    gap: 50px;
+}
+.sot{
+    margin-top: 100px;
+    width: 140px;
+    height: 65px;
+    top: 300px;
+    line-height: 150%;
+    font-weight: 50px;
+    left: 45px;
+    opacity: 1;
+    color: black;
+    background-color: rgba(118, 185, 0, 1);
+
+}
